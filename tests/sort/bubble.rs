@@ -13,7 +13,7 @@ fn test_bubble_sort() {
 }
 
 #[test]
-pub fn test_cocktail_sort() {
+fn test_cocktail_sort() {
     let data = DATA.clone();
 
     for (i, vec) in data.unsorted.iter().enumerate() {
