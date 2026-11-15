@@ -213,9 +213,9 @@ impl<T> SLinkedList<T> {
         self.tail = None;
         self.len = 0;
 
-        for i in 0..MAXLEN {
-            self.nodes[i].next = Some(i + 1);
-            self.nodes[i].prev = None;
+        for (i, item) in self.nodes.iter_mut().enumerate().take(MAXLEN) {
+            item.next = Some(i + 1);
+            item.prev = None;
         }
 
         self.nodes[MAXLEN - 1].next = None;
