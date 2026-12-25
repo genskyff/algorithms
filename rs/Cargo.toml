@@ -8,4 +8,12 @@ license = "AGPL-3.0-only"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dev-dependencies]
-rand = "0.10.4"
+rand = "0.10.5"
+
+[profile.release]
+debug = "line-tables-only"
+strip = "debuginfo"
+trim-paths = "object"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
