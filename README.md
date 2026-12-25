@@ -1,17 +1,66 @@
-# Algorithms Study Implementations
+# Algorithms implemented in Rust
 
 ## Overview
 
-This repository records my journey studying classic algorithms and data structures. I revisit the same topics across multiple programming languages (currently C and Rust, with more planned) to reinforce understanding through hands-on implementations. Each language lives in its own workspace with dedicated tooling, tests, and documentation.
+This repository records my journey studying classic algorithms and data structures through hands-on implementations in Rust.
 
-## Directory Structure
+## Features
 
-Every language implementation lives in its own subdirectory (e.g., `c/`, `rs/`). Consult the README within each directory for language-specific setup, tooling, and progress notes.
+- Only use stable Rust
+- Uses unsafe in only a few implementations
+- Includes integration tests
+- Includes documentation
 
-## Quick Start
+## Usage
 
-Clone the repository, choose the language directory you want to explore, and follow the workflow documented in that subdirectory’s README.
+You need to install Rust, and then run the following commands.
+
+To perform integration tests:
+
+```shell
+cargo test
+```
+
+To view the documentation:
+
+```shell
+cargo doc --open
+```
 
 ## Roadmap
 
-Each language subdirectory keeps its own checklist of algorithms and data structures to work through. Refer to the corresponding README for the current progress and planned additions.
+- [ ] Sorting
+  - [x] Bubble sort
+  - [x] Cocktail sort
+  - [ ] Heap sort
+  - [x] Insertion sort
+  - [x] Binary insertion sort
+  - [x] Shell sort
+  - [x] Merge sort (recursion version)
+  - [x] Merge sort (iteration version)
+  - [x] Quick sort
+  - [x] Selection sort
+  - [ ] Bucket sort
+  - [ ] Counting sort
+  - [ ] Radix sort
+- [ ] Data structures
+  - [x] Vector
+  - [x] Linear lists
+    - [x] Sequential list
+    - [x] Static linked list
+    - [x] Linked list
+  - [x] Queue
+    - [x] Array queue
+    - [x] Linked queue
+  - [x] Stack
+    - [x] Array stack
+    - [x] Linked stack
+  - [x] Hash table
+  - [ ] Tree
+  - [ ] Heap
+  - [ ] Graph
+- [ ] String
+  - [x] Brute force
+  - [ ] KMP
+- [ ] Searching
+- ...
