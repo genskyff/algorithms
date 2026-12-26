@@ -1,4 +1,4 @@
-use algo_rs::string::Kmp;
+use algo::string::Kmp;
 
 #[test]
 #[ignore]

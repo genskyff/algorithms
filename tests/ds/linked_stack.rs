@@ -1,4 +1,4 @@
-use algo_rs::ds::LinkedStack;
+use algo::ds::LinkedStack;
 
 const LEN: usize = 6;
 const TEST_DATA: [i32; 6] = [0, 1, 2, 3, 4, 5];

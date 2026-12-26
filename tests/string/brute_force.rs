@@ -1,4 +1,4 @@
-use algo_rs::string::BruteForce;
+use algo::string::BruteForce;
 
 #[test]
 fn test_brute_force() {

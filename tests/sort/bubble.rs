@@ -1,5 +1,5 @@
 use crate::DATA;
-use algo_rs::sort::Bubble;
+use algo::sort::Bubble;
 
 #[test]
 fn test_bubble_sort() {

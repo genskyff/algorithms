@@ -1,5 +1,5 @@
 use crate::DATA;
-use algo_rs::sort::Quick;
+use algo::sort::Quick;
 
 #[test]
 fn test_quick_sort() {

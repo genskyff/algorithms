@@ -1,5 +1,5 @@
 use crate::DATA;
-use algo_rs::sort::Insertion;
+use algo::sort::Insertion;
 
 #[test]
 fn test_insertion_sort() {

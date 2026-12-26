@@ -1,4 +1,4 @@
-use algo_rs::ds::ArrayStack;
+use algo::ds::ArrayStack;
 
 const LEN: usize = 6;
 const TEST_DATA: [i32; LEN] = [0, 1, 2, 3, 4, 5];

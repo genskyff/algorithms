@@ -1,5 +1,5 @@
 use crate::DATA;
-use algo_rs::sort::Merge;
+use algo::sort::Merge;
 
 #[test]
 fn test_merge_sort_recu() {

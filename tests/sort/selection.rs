@@ -1,5 +1,5 @@
 use crate::DATA;
-use algo_rs::sort::Selection;
+use algo::sort::Selection;
 
 #[test]
 fn test_selection_sort() {
